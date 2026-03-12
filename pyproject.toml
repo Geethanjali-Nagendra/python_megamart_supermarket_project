@@ -1,7 +1,7 @@
 [project]
-name = "simple-python-project"
+name = "python_megamart_supermarket"
 version = "0.1.0"
-description = "Add your description here"
+description = "simple Python-based supermarket inventory management system"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = []
