@@ -1,0 +1,48 @@
+{
+    "fruits": [
+        {
+            "name": "Apple",
+            "weight_kg": 1.0,
+            "price_per_kg": 250,
+            "is_seedless": false
+        },
+        {
+            "name": "Banana",
+            "weight_kg": 1.0,
+            "price_per_kg": 120,
+            "is_seedless": false
+        },
+        {
+            "name": "Grapes",
+            "weight_kg": 0.5,
+            "price_per_kg": 300,
+            "is_seedless": true
+        },
+        {
+            "name": "Mango",
+            "weight_kg": 1.0,
+            "price_per_kg": 200,
+            "is_seedless": false
+
+        },
+        {
+            "name": "Orange",
+            "weight_kg": 1.0,
+            "price_per_kg": 200,
+            "is_seedless": true
+        },
+        {
+            "name": "Pineapple",
+            "weight_kg": 1.0,
+            "price_per_kg": 80,
+            "is_seedless": false
+        },
+        {
+            "name": "Watermelon",
+            "weight_kg": 1.0,
+            "price_per_kg": 60,
+            "is_seedless": true
+
+        }  
+    ]
+}
