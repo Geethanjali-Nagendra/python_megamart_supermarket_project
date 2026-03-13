@@ -1,0 +1,71 @@
+{
+    "vegetables": [
+        {
+            "name": "Beans",
+            "weight_kg": 1.0,
+            "price_per_kg": 50,
+            "is_organic": true
+        },
+        {
+            "name": "Beetroot",
+            "weight_kg": 1.0,
+            "price_per_kg": 80,
+            "is_organic": false
+        },
+        {
+            "name": "Brinjal",
+            "weight_kg": 1.0,
+            "price_per_kg": 55,
+            "is_organic": true
+        },
+        {
+            "name": "Cabbage",
+            "weight_kg": 1.0,
+            "price_per_kg": 35,
+            "is_organic": false
+        },
+        {
+            "name": "Capsicum",
+            "weight_kg": 1.0,
+            "price_per_kg": 100,
+            "is_organic": false
+        },
+        {
+            "name": "Carrot",
+            "weight_kg": 1.0,
+            "price_per_kg": 80,
+            "is_organic": true
+        },
+        {
+            "name": "Cauliflower",
+            "weight_kg": 1.0,
+            "price_per_kg": 60,
+            "is_organic": false
+        },
+        {
+            "name": "Onion",
+            "weight_kg": 1.0,
+            "price_per_kg": 45,
+            "is_organic": true
+        },
+        {
+            "name": "Potato",
+            "weight_kg": 1.0,
+            "price_per_kg": 30,
+            "is_organic": true
+        },
+        {
+            "name": "Radish",
+            "weight_kg": 1.0,
+            "price_per_kg": 40,
+            "is_organic": false
+        }, 
+        {
+            "name": "Tomato",
+            "weight_kg": 1.0,
+            "price_per_kg": 40,
+            "is_organic": true
+        }
+
+    ]
+}
